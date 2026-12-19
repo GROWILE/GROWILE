@@ -33,3 +33,5 @@ Thumbs.db
 
 # pnpm store (if local)
 .pnpm-store
+*.onnx
+.logs-*.txt
