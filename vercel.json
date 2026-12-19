@@ -35,6 +35,18 @@
       "destination": "/seo/privacy-policy/index.html"
     },
     {
+      "source": "/image",
+      "destination": "https://image-xi-jet.vercel.app/"
+    },
+    {
+      "source": "/image-assets/:path*",
+      "destination": "https://image-xi-jet.vercel.app/image-assets/:path*"
+    },
+    {
+      "source": "/image/:path*",
+      "destination": "https://image-xi-jet.vercel.app/image/:path*"
+    },
+    {
       "source": "/pdf",
       "destination": "https://growile-pdf.vercel.app/pdf"
     },

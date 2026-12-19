@@ -46,7 +46,7 @@ export const imageTools: ImageTool[] = [
   { id: "image-rotator", title: "Image Rotator", description: "Rotate images to the correct orientation.", category: "Edit", href: "/image/image-rotator", available: true, icon: "rotate" },
   { id: "image-flipper", title: "Image Flipper", description: "Flip images horizontally or vertically.", category: "Edit", href: "/image/image-flipper", available: true, icon: "flip" },
   { id: "image-converter", title: "Image Converter", description: "Convert images to WebP, JPG, or PNG with transparency and quality controls.", category: "Conversion", href: "/image/image-converter", available: true, icon: "convert" },
-  { id: "image-to-pdf", title: "Image to PDF", description: "Turn one or more images into a PDF.", category: "Conversion", href: "/pdf/jpg-to-pdf", popular: true, icon: "pdf" },
+  { id: "image-to-pdf", title: "Image to PDF", description: "Turn one or more images into a PDF.", category: "Conversion", href: "/pdf/jpg-to-pdf", popular: true, available: true, icon: "pdf" },
 ];
 
 export const imageToolCardThemes = ["blue", "orange", "green", "purple", "teal"] as const;
