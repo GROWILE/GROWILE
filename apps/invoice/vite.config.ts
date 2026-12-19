@@ -8,6 +8,8 @@ export default defineConfig({
   base: '/',
   build: {
     assetsDir: 'invoice-assets',
+    minify: false,
+    cssMinify: false,
   },
 
   server: {

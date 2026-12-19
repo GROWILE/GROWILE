@@ -13,6 +13,7 @@
 /* Styles the navbar container for flex layout and alignment. */
 .navbar-container {
   max-width: 1300px;
+  width: 100%;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -40,7 +41,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 92px;
+  gap: clamp(24px, 6vw, 92px);
 }
 
 /* Styles the navbar menu toggle for visual appearance. */
@@ -90,7 +91,7 @@
 }
 
 /* Applies nested styles at (max-width: 600px). */
-@media (max-width: 600px) {
+@media (max-width: 900px) {
   /* Styles the navbar container for spacing and layout. */
   .navbar-container {
     position: relative;

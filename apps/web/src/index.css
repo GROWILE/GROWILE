@@ -8,8 +8,34 @@
   padding: 0;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  min-width: 0;
+}
+
 /* Styles the body for text appearance and alignment. */
 body {
   font-family: 'Manrope', sans-serif;
+  overflow-x: hidden;
 }
 
+@media (min-width: 1000px) {
+  .navbar-container,
+  .hero,
+  .h2-section,
+  .tools-footer-inner,
+  .footer-cta,
+  .footer-columns,
+  .footer-legal,
+  .products,
+  .terms-layout,
+  .privacy-policy-page,
+  .about-page,
+  .mission-vision {
+    width: 100%;
+    max-width: none;
+  }
+}

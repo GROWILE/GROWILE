@@ -5,6 +5,7 @@
 .file-upload-wrapper {
   box-sizing: border-box;
   width: min(100%, 1230px);
+  min-width: 0;
   padding: 20px;
   margin: 0 auto;
   border-radius: 28px;
@@ -15,7 +16,8 @@
 /* Styles the file upload box for flex layout and alignment. */
 .file-upload-box {
   box-sizing: border-box;
-  min-height: 488px;
+  min-width: 0;
+  min-height: clamp(360px, 36vw, 488px);
   padding: 60px clamp(24px, 7vw, 96px);
   border: 3px dashed color-mix(in srgb, var(--color-text-highlight) 90%, transparent);
   border-radius: 5px;
@@ -40,6 +42,7 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
+  max-width: 100%;
   margin-bottom: 20px;
 }
 
@@ -102,6 +105,7 @@
   line-height: 1.5;
   color: color-mix(in srgb, var(--color-primary) 70%, transparent);
   margin: 0 0 46px;
+  overflow-wrap: anywhere;
 }
 
 /* Styles the file upload button for spacing and layout. */
@@ -253,6 +257,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
+  min-width: 0;
   padding: 16px;
   border: 1px solid color-mix(in srgb, var(--color-primary) 12%, transparent);
   border-radius: 10px;
@@ -459,8 +464,12 @@
 /* ---- Action button (Compress / Convert / etc.) ---- */
 
 .file-action-button {
-  display: inline-block;
-  background: var(--color-accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  white-space: nowrap;
+  background: var(--color-text-highlight);
   color: var(--color-secondary);
   border: none;
   border-radius: 999px;
@@ -473,7 +482,7 @@
 
 /* Styles the file action button hover state for colors and background. */
 .file-action-button:hover {
-  background: color-mix(in srgb, var(--color-accent) 86%, var(--color-primary));
+  background: color-mix(in srgb, var(--color-text-highlight) 86%, var(--color-primary));
 }
 
 /* Styles the file action button disabled state for interaction behavior. */
@@ -570,3 +579,4 @@
     display: none;
   }
 }
+.file-action-icon { display: block; flex: 0 0 auto; }

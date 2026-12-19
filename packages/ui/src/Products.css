@@ -6,6 +6,13 @@
   padding: 72px 24px 112px;
 }
 
+@media (min-width: 1000px) {
+  .products {
+    width: 100%;
+    max-width: none;
+  }
+}
+
 /* Styles the products heading for spacing and layout. */
 .products-heading {
   margin: 0 0 32px;

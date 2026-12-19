@@ -1,5 +1,4 @@
 // Renders the shared site footer and its navigation links.
-import AdSpace from "./AdSpace";
 import "./Footer.css";
 
 type FooterProps = {
@@ -18,6 +17,7 @@ function createFooterColumns(invoiceHref: string) {
     links: [
       { label: "PDF", href: "/pdf" },
       { label: "Invoice", href: invoiceHref },
+      { label: "Image", href: "/image" },
     ],
   },
   {
@@ -32,14 +32,11 @@ export default function Footer({
   invoiceHref = "/invoice",
   termsHref = "https://growile.com/terms-of-service",
   privacyHref = "/privacy-policy",
-  showAdSpace = false,
-  reserveBottomAdSpace = true,
 }: FooterProps) {
   const footerColumns = createFooterColumns(invoiceHref);
 
   return (
-    <footer className={`footer${reserveBottomAdSpace ? "" : " footer--no-bottom-ad-space"}`}>
-      {showAdSpace && <AdSpace compact className="footer-ad-space" />}
+    <footer className="footer footer--no-bottom-ad-space">
 
       <div className="footer-cta">
         <h2 className="footer-cta-title">Simplify Your Workflow with Growile's Free Toolkit.</h2>

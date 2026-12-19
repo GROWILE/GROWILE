@@ -1,0 +1,90 @@
+[2J[3J[H[[90m10:24:44 pm[0m] Starting compilation in watch mode...
+
+[[90m10:24:48 pm[0m] Found 0 errors. Watching for file changes.
+
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [InstanceLoader] AppModule dependencies initialized +12ms
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [InstanceLoader] BackgroundRemoverModule dependencies initialized +1ms
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [RoutesResolver] AppController {/api}: +9ms
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [RouterExplorer] Mapped {/api, GET} route +4ms
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [RouterExplorer] Mapped {/api/health, GET} route +1ms
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [RoutesResolver] BackgroundRemoverController {/api/image/background-remover}: +0ms
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [RouterExplorer] Mapped {/api/image/background-remover, POST} route +1ms
+[Nest] 10460  - 20/10/2026, 10:24:50 pm     LOG [NestApplication] Nest application successfully started +688ms
+[2J[3J[H[[90m11:12:50 pm[0m] File change detected. Starting incremental compilation...
+
+[2J[3J[H[[90m11:13:25 pm[0m] File change detected. Starting incremental compilation...
+
+[[90m11:13:26 pm[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m11:13:27 pm[0m] File change detected. Starting incremental compilation...
+
+[[90m11:13:28 pm[0m] Found 0 errors. Watching for file changes.
+
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [InstanceLoader] AppModule dependencies initialized +12ms
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [InstanceLoader] BackgroundRemoverModule dependencies initialized +0ms
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [RoutesResolver] AppController {/api}: +12ms
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [RouterExplorer] Mapped {/api, GET} route +4ms
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [RouterExplorer] Mapped {/api/health, GET} route +0ms
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [RoutesResolver] BackgroundRemoverController {/api/image/background-remover}: +1ms
+[Nest] 11928  - 20/10/2026, 11:13:30 pm     LOG [RouterExplorer] Mapped {/api/image/background-remover, POST} route +1ms
+[2J[3J[H[[90m11:13:30 pm[0m] File change detected. Starting incremental compilation...
+
+[[90m11:13:31 pm[0m] Found 0 errors. Watching for file changes.
+
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [InstanceLoader] AppModule dependencies initialized +25ms
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [InstanceLoader] BackgroundRemoverModule dependencies initialized +1ms
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [RoutesResolver] AppController {/api}: +15ms
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [RouterExplorer] Mapped {/api, GET} route +4ms
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [RouterExplorer] Mapped {/api/health, GET} route +1ms
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [RoutesResolver] BackgroundRemoverController {/api/image/background-remover}: +1ms
+[Nest] 1580  - 20/10/2026, 11:13:32 pm     LOG [RouterExplorer] Mapped {/api/image/background-remover, POST} route +2ms
+[Nest] 1580  - 20/10/2026, 11:13:33 pm     LOG [NestApplication] Nest application successfully started +818ms
+[2J[3J[H[[90m11:16:49 pm[0m] File change detected. Starting incremental compilation...
+
+[[90m11:16:49 pm[0m] Found 0 errors. Watching for file changes.
+
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [InstanceLoader] AppModule dependencies initialized +11ms
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [InstanceLoader] BackgroundRemoverModule dependencies initialized +1ms
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [RoutesResolver] AppController {/api}: +13ms
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [RouterExplorer] Mapped {/api, GET} route +4ms
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [RouterExplorer] Mapped {/api/health, GET} route +1ms
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [RoutesResolver] BackgroundRemoverController {/api/image/background-remover}: +1ms
+[Nest] 11548  - 20/10/2026, 11:16:51 pm     LOG [RouterExplorer] Mapped {/api/image/background-remover, POST} route +1ms
+[Nest] 11548  - 20/10/2026, 11:16:52 pm     LOG [NestApplication] Nest application successfully started +668ms
+[2J[3J[H[[90m11:18:42 pm[0m] File change detected. Starting incremental compilation...
+
+[[90m11:18:43 pm[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m11:18:43 pm[0m] File change detected. Starting incremental compilation...
+
+[[90m11:18:44 pm[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m11:18:46 pm[0m] File change detected. Starting incremental compilation...
+
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [InstanceLoader] AppModule dependencies initialized +13ms
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [InstanceLoader] BackgroundRemoverModule dependencies initialized +1ms
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [RoutesResolver] AppController {/api}: +12ms
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [RouterExplorer] Mapped {/api, GET} route +3ms
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [RouterExplorer] Mapped {/api/health, GET} route +1ms
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [RoutesResolver] BackgroundRemoverController {/api/image/background-remover}: +1ms
+[Nest] 12932  - 20/10/2026, 11:18:46 pm     LOG [RouterExplorer] Mapped {/api/image/background-remover, POST} route +3ms
+[[90m11:18:46 pm[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m11:18:47 pm[0m] File change detected. Starting incremental compilation...
+
+[[90m11:18:47 pm[0m] Found 0 errors. Watching for file changes.
+
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [InstanceLoader] AppModule dependencies initialized +28ms
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [InstanceLoader] BackgroundRemoverModule dependencies initialized +1ms
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [RoutesResolver] AppController {/api}: +9ms
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [RouterExplorer] Mapped {/api, GET} route +3ms
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [RouterExplorer] Mapped {/api/health, GET} route +1ms
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [RoutesResolver] BackgroundRemoverController {/api/image/background-remover}: +1ms
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [RouterExplorer] Mapped {/api/image/background-remover, POST} route +1ms
+[Nest] 12460  - 20/10/2026, 11:18:49 pm     LOG [NestApplication] Nest application successfully started +577ms

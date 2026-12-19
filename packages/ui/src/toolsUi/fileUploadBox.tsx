@@ -13,6 +13,18 @@ export type FileUploadSource = {
   onSelect: () => void;
 };
 
+type SelectedContentRenderer = ReactNode | ((openFilePicker: () => void) => ReactNode);
+
+function UploadIcon() {
+  return <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M12 16V4m0 0 4 4m-4-4L8 8M5 13v5h14v-5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>;
+}
+
+function ActionIcon({ title, label }: { title: string; label: string }) {
+  const text = `${title} ${label}`.toLowerCase();
+  const path = text.includes("download") ? "M12 3v12m0 0 4-4m-4 4-4-4M5 20h14" : text.includes("rotate") ? "M15 5h5v5m0 0a8 8 0 1 1-2-5" : text.includes("crop") ? "M5 9V5h4m6 0h4v4m0 6v4h-4m-6 0H5v-4" : text.includes("resize") ? "M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" : text.includes("compress") ? "M8 3v5H3m13 8v5h5M3 8l5-5m8 13 5-5" : text.includes("convert") ? "M4 7h15m0 0-4-4m4 4-4 4M20 17H5m0 0 4-4m-4 4 4 4" : "M12 5v14m-7-7h14";
+  return <svg className="file-action-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d={path} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>;
+}
+
 export type FileUploadBoxProps = {
   icon: ReactNode;
   title: string;
@@ -20,11 +32,15 @@ export type FileUploadBoxProps = {
   buttonLabel: string;
   actionLabel: string;
   actionDisabled?: boolean;
+  hideAction?: boolean;
   accept: string;
   onAction: (file: File) => void;
   onFilesAction?: (files: File[]) => void;
   onSelectionChange?: (files: File[]) => void;
-  selectedContent?: ReactNode;
+  selectedContent?: SelectedContentRenderer;
+  initialFiles?: File[];
+  hideSelectedHeader?: boolean;
+  hideReadyMessage?: boolean;
   multiple?: boolean;
   maxFiles?: number;
   sources?: FileUploadSource[];
@@ -67,11 +83,15 @@ export default function FileUploadBox({
   buttonLabel,
   actionLabel,
   actionDisabled = false,
+  hideAction = false,
   accept,
   onAction,
   onFilesAction,
   onSelectionChange,
   selectedContent,
+  initialFiles = [],
+  hideSelectedHeader = false,
+  hideReadyMessage = false,
   multiple = false,
   maxFiles = 50,
   sources = [],
@@ -81,11 +101,12 @@ export default function FileUploadBox({
   const inputId = useId();
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [isDragging, setIsDragging] = useState(false);
-  const [selectedFiles, setSelectedFiles] = useState<File[]>([]);
+  const [selectedFiles, setSelectedFiles] = useState<File[]>(initialFiles);
   const [draggedIndex, setDraggedIndex] = useState<number | null>(null);
   const [isRemoveAllConfirmationOpen, setIsRemoveAllConfirmationOpen] = useState(false);
   const selectedFile = selectedFiles[0] ?? null;
   const toolTheme = getToolTheme(title);
+  const hideImageToolHeader = className.includes("image-");
 
   const selectFiles = /* Selects files. */ (files: File[], append = false) => {
     const existingFiles = append && multiple ? selectedFiles : [];
@@ -185,7 +206,7 @@ export default function FileUploadBox({
             className="file-upload-button"
             onClick={/* Runs when the user triggers click. */ () => fileInputRef.current?.click()}
           >
-            <span className="file-upload-plus">+</span> {buttonLabel}
+            <UploadIcon /> {buttonLabel}
           </button>
 
           {sources.length > 0 && (
@@ -210,19 +231,21 @@ export default function FileUploadBox({
 
       {selectedFiles.length > 0 && (
         <div className="file-upload-box file-upload-box-selected">
-          <div className="file-selected-header">
-            <span className="file-selected-icon" aria-hidden="true">
-              <FileCheckIcon width={28} height={28} />
-            </span>
-            <div>
-              <p className="file-selected-eyebrow">
-                {selectedFiles.length} {selectedFiles.length === 1 ? "file" : "files"} selected
-              </p>
-              <h2 className="file-upload-title">{title}</h2>
+          {!hideSelectedHeader && !hideImageToolHeader && (
+            <div className="file-selected-header">
+              <span className="file-selected-icon" aria-hidden="true">
+                <FileCheckIcon width={28} height={28} />
+              </span>
+              <div>
+                <p className="file-selected-eyebrow">
+                  {selectedFiles.length} {selectedFiles.length === 1 ? "file" : "files"} selected
+                </p>
+                <h2 className="file-upload-title">{title}</h2>
+              </div>
             </div>
-          </div>
+          )}
 
-          {selectedContent}
+          {typeof selectedContent === "function" ? selectedContent(() => fileInputRef.current?.click()) : selectedContent}
 
           <div className={`file-selected-grid ${multiple ? "file-selected-grid-multiple" : ""}`}>
             {selectedFiles.map(/* Builds a value for each item in the collection. */ (file) => (
@@ -244,26 +267,31 @@ export default function FileUploadBox({
             ))}
           </div>
 
-          <p className="file-selected-ready">
-            {selectedFiles.length === 1
-              ? "Your file is ready. You can convert it or choose a different file."
-              : `${selectedFiles.length} JPG images are ready to convert.`}
-          </p>
+          {!hideReadyMessage && (
+            <p className="file-selected-ready">
+              {selectedFiles.length === 1
+                ? "Your file is ready. You can convert it or choose a different file."
+                : `${selectedFiles.length} JPG images are ready to convert.`}
+            </p>
+          )}
 
-          <button
-            type="button"
-            className="file-action-button"
-            disabled={actionDisabled}
-            onClick={/* Runs when the user triggers click. */ () => {
-              if (multiple && onFilesAction) {
-                onFilesAction(selectedFiles);
-              } else {
-                onAction(selectedFiles[0]);
-              }
-            }}
-          >
-            {actionLabel}
-          </button>
+          {!hideAction && (
+            <button
+              type="button"
+              className="file-action-button"
+              disabled={actionDisabled}
+              onClick={/* Runs when the user triggers click. */ () => {
+                if (multiple && onFilesAction) {
+                  onFilesAction(selectedFiles);
+                } else {
+                  onAction(selectedFiles[0]);
+                }
+              }}
+            >
+              <ActionIcon title={title} label={actionLabel} />
+              <span>{actionLabel}</span>
+            </button>
+          )}
 
           <div className="file-upload-secondary-actions">
             {multiple && selectedFiles.length < maxFiles && (

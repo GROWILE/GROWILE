@@ -2,6 +2,7 @@
 /* Styles the hero component. */
 .hero {
   max-width: 1200px;
+  width: 100%;
   margin: 0 auto;
   padding: 92px 24px 72px;
   text-align: center;
@@ -17,7 +18,7 @@
 /* Styles the hero title for spacing and layout. */
 .hero-title {
   color: var(--color-primary);
-  font-size: 56px;
+  font-size: clamp(36px, 5vw, 56px);
   line-height: 1.15;
   margin: 0 auto 26px;
   max-width: 1200px;
@@ -68,9 +69,7 @@
   }
 
   /* Styles the hero title for text appearance and alignment. */
-  .hero-title {
-    font-size: 44px;
-  }
+  .hero-title { font-size: clamp(32px, 6vw, 44px); }
 
   /* Styles the hero subtitle for text appearance and alignment. */
   .hero-subtitle {
@@ -85,9 +84,7 @@
     padding: 64px 20px 52px;
   }
   /* Styles the hero title for text appearance and alignment. */
-  .hero-title {
-    font-size: 36px;
-  }
+  .hero-title { font-size: clamp(28px, 9vw, 36px); }
   /* Styles the hero subtitle for text appearance and alignment. */
   .hero-subtitle {
     font-size: 16px;

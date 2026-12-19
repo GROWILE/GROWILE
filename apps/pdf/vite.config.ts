@@ -6,7 +6,9 @@ import path from 'path'
 export default defineConfig({
   plugins: [react()],
   build: {
-    outDir: 'dist'
+    outDir: 'dist',
+    minify: false,
+    cssMinify: false,
   },
   base: '/pdf/',
   resolve: {

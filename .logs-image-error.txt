@@ -1,0 +1,3 @@
+$ vite "--host" "localhost" "--port" "5176"
+11:11:07 pm [vite] (client) [console.error] Cannot update a component (`PngToJpg`) while rendering a different component (`FileUploadBox`). To locate the bad setState() call inside `FileUploadBox`, follow the stack trace as described in https://react.dev/link/setstate-in-render
+12:04:55 am [vite] (client) [console.error] Cannot update a component (`ImageConverter`) while rendering a different component (`FileUploadBox`). To locate the bad setState() call inside `FileUploadBox`, follow the stack trace as described in https://react.dev/link/setstate-in-render

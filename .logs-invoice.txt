@@ -1,0 +1,6 @@
+10:30:39 pm [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v8.2.2  ready in 1782 ms
+
+  ➜  Local:   http://localhost:5174/
+10:30:40 pm [vite] (client) [optimizer] bundling dependencies...

@@ -2,7 +2,7 @@
 /* Styles the footer component. */
 .footer {
   padding-top: 60px;
-  padding-bottom: 120px;
+  padding-bottom: 0;
 }
 
 /* Styles the footer no bottom ad space for spacing and layout. */
@@ -74,6 +74,14 @@
   grid-template-columns: repeat(4, 1fr);
   gap: 32px;
   padding: 48px 24px 40px;
+}
+
+@media (min-width: 1000px) {
+  .footer-cta,
+  .footer-columns {
+    width: 100%;
+    max-width: none;
+  }
 }
 
 /* Styles the footer column title for spacing and layout. */

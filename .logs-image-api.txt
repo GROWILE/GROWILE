@@ -1,0 +1,9 @@
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [NestFactory] Starting Nest application...
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [InstanceLoader] AppModule dependencies initialized +11ms
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [InstanceLoader] BackgroundRemoverModule dependencies initialized +1ms
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [RoutesResolver] AppController {/api}: +10ms
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [RouterExplorer] Mapped {/api, GET} route +5ms
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [RouterExplorer] Mapped {/api/health, GET} route +1ms
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [RoutesResolver] BackgroundRemoverController {/api/image/background-remover}: +0ms
+[Nest] 16648  - 15/10/2026, 10:49:11 pm     LOG [RouterExplorer] Mapped {/api/image/background-remover, POST} route +1ms
+[Nest] 16648  - 15/10/2026, 10:49:12 pm     LOG [NestApplication] Nest application successfully started +1363ms

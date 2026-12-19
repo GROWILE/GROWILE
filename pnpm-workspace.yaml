@@ -1,7 +1,10 @@
 packages:
   - "apps/*"
   - "packages/*"
+  - "Services/*"
 allowBuilds:
   core-js: true
+  onnxruntime-node: false
+  protobufjs: false
 minimumReleaseAgeExclude:
   - lucide-react@1.47.0

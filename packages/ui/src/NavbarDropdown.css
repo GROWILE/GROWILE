@@ -35,8 +35,9 @@
 /* Styles the navbar dropdown menu wide for grid layout and alignment. */
 .navbar-dropdown-menu-wide {
   display: grid;
-  grid-template-columns: repeat(5, minmax(145px, 1fr));
-  width: min(1120px, calc(100vw - 32px));
+  grid-template-columns: repeat(auto-fit, minmax(145px, max-content));
+  width: max-content;
+  max-width: calc(100vw - 32px);
   padding: 12px;
   gap: 2px 8px;
 }
@@ -89,6 +90,26 @@
   text-decoration: none;
   font-size: 15px;
   transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.navbar-dropdown-item-label {
+  min-width: 0;
+}
+
+.navbar-dropdown-item-disabled {
+  color: color-mix(in srgb, var(--color-primary) 52%, transparent);
+  cursor: not-allowed;
+}
+
+.navbar-dropdown-item-status {
+  margin-left: auto;
+  color: color-mix(in srgb, var(--color-primary) 48%, transparent);
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.navbar-dropdown-item-disabled .navbar-dropdown-item-status {
+  color: color-mix(in srgb, var(--color-primary) 48%, transparent);
 }
 
 /* Styles the navbar dropdown item for spacing and layout. */
@@ -184,8 +205,13 @@
   background: color-mix(in srgb, var(--navbar-product-color) 18%, var(--color-secondary));
 }
 
+.navbar-dropdown-item-disabled:hover {
+  color: color-mix(in srgb, var(--color-primary) 52%, transparent);
+  background: transparent;
+}
+
 /* Applies nested styles at (max-width: 600px). */
-@media (max-width: 600px) {
+@media (max-width: 900px) {
   /* Styles the navbar dropdown for element sizing. */
   .navbar-dropdown {
     width: 100%;
@@ -210,6 +236,7 @@
   .navbar-dropdown-menu-wide {
     display: block;
     width: min(100%, 300px);
+    max-width: 100%;
     padding: 0;
   }
 

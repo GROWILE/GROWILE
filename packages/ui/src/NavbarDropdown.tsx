@@ -7,6 +7,8 @@ export type NavbarLink = {
   href: string;
   icon?: ReactNode;
   colorTheme?: "blue" | "orange" | "green" | "purple" | "teal";
+  disabled?: boolean;
+  statusLabel?: string;
 };
 
 export type NavbarLinkGroup = {
@@ -41,6 +43,43 @@ export default function NavbarDropdown({
   const menuClassName = `navbar-dropdown-menu ${
     hasGroups || items.length > 10 ? "navbar-dropdown-menu-wide" : ""
   }`.trim();
+  const renderItem = (item: NavbarLink) => {
+    const className = `navbar-dropdown-item ${item.colorTheme ? `theme-${item.colorTheme}` : ""} ${
+      item.disabled ? "navbar-dropdown-item-disabled" : ""
+    }`.trim();
+    const content = (
+      <>
+        {item.colorTheme ? (
+          <span className="navbar-dropdown-product-icon">{item.icon}</span>
+        ) : (
+          item.icon
+        )}
+        <span className="navbar-dropdown-item-label">{item.label}</span>
+        {item.statusLabel && (
+          <span className="navbar-dropdown-item-status">{item.statusLabel}</span>
+        )}
+      </>
+    );
+
+    if (item.disabled) {
+      return (
+        <span key={item.label} className={className} aria-disabled="true">
+          {content}
+        </span>
+      );
+    }
+
+    return (
+      <a
+        key={item.label}
+        href={item.href}
+        className={className}
+        onClick={onItemSelect}
+      >
+        {content}
+      </a>
+    );
+  };
 
   return (
     <div
@@ -67,34 +106,10 @@ export default function NavbarDropdown({
                     {group.icon}
                     {group.label}
                   </h3>
-                  {group.items.map(/* Builds a value for each item in the collection. */ (item) => (
-                    <a
-                      key={item.label}
-                      href={item.href}
-                      className={`navbar-dropdown-item ${item.colorTheme ? `theme-${item.colorTheme}` : ""}`.trim()}
-                      onClick={onItemSelect}
-                    >
-                      {item.colorTheme ? (
-                        <span className="navbar-dropdown-product-icon">{item.icon}</span>
-                      ) : item.icon}
-                      {item.label}
-                    </a>
-                  ))}
+                  {group.items.map(renderItem)}
                 </div>
               ))
-            : items.map(/* Builds a value for each item in the collection. */ (item) => (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  className={`navbar-dropdown-item ${item.colorTheme ? `theme-${item.colorTheme}` : ""}`.trim()}
-                  onClick={onItemSelect}
-                >
-                  {item.colorTheme ? (
-                    <span className="navbar-dropdown-product-icon">{item.icon}</span>
-                  ) : item.icon}
-                  {item.label}
-                </a>
-              ))}
+            : items.map(renderItem)}
         </div>
       )}
     </div>

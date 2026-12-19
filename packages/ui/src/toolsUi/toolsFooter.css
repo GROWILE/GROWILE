@@ -11,7 +11,7 @@
 /* Styles the tools footer inner for grid layout and alignment. */
 .tools-footer-inner {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
   gap: 32px;
   max-width: 1180px;
   margin: 0 auto;
@@ -44,10 +44,14 @@
 }
 
 /* Styles the tools footer list for text appearance and alignment. */
-.tools-footer-list a {
+.tools-footer-list a,
+.tools-footer-list span {
   color: color-mix(in srgb, var(--color-primary) 62%, transparent);
   font-size: 18px;
   text-decoration: none;
+}
+
+.tools-footer-list a {
   transition: color 0.2s ease;
 }
 
@@ -57,11 +61,15 @@
   color: var(--color-accent);
 }
 
+.tools-footer-list span[aria-disabled="true"] {
+  cursor: default;
+}
+
 /* Applies nested styles at (max-width: 900px). */
 @media (max-width: 900px) {
   /* Styles the tools footer inner for visual appearance. */
   .tools-footer-inner {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
   }
 }
 

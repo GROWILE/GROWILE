@@ -4,6 +4,7 @@ import "./toolsFooter.css";
 export type ToolsFooterLink = {
   label: string;
   href: string;
+  disabled?: boolean;
 };
 
 export type ToolsFooterCategory = {
@@ -32,7 +33,11 @@ export default function ToolsFooter({
             <ul className="tools-footer-list">
               {category.tools.map(/* Builds a value for each item in the collection. */ (tool) => (
                 <li key={tool.label}>
-                  <a href={tool.href}>{tool.label}</a>
+                  {tool.disabled ? (
+                    <span aria-disabled="true">{tool.label}</span>
+                  ) : (
+                    <a href={tool.href}>{tool.label}</a>
+                  )}
                 </li>
               ))}
             </ul>

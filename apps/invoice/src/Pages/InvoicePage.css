@@ -75,9 +75,9 @@
 /* Styles the invoice form with ad for grid layout and alignment. */
 .invoice-form-with-ad {
 	display: grid;
-	grid-template-columns: minmax(0, 1fr) 260px;
+	grid-template-columns: minmax(0, 1fr);
 	align-items: start;
-	gap: 28px;
+	gap: 0;
 	max-width: 1300px;
 	margin: 0 auto;
 }

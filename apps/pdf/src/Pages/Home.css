@@ -2,6 +2,7 @@
 /* Styles the home page. */
 .all-pdf-tools {
   max-width: 1300px;
+  width: 100%;
   margin: 0 auto;
   padding: 56px 24px 80px;
   color: var(--color-primary);
@@ -87,7 +88,7 @@
 /* Styles the all pdf tools grid for grid layout and alignment. */
 .all-pdf-tools-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 16px;
 }
 
@@ -127,9 +128,7 @@
   }
 
   /* Styles the all pdf tools grid for visual appearance. */
-  .all-pdf-tools-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  .all-pdf-tools-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
 
 }
 
