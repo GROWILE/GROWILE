@@ -43,20 +43,12 @@
       "destination": "https://image-xi-jet.vercel.app/image-assets/:path*"
     },
     {
-      "source": "/image/sitemap.xml",
-      "destination": "https://image-xi-jet.vercel.app/sitemap.xml"
-    },
-    {
       "source": "/image/:path*",
       "destination": "https://image-xi-jet.vercel.app/image/:path*"
     },
     {
       "source": "/pdf",
       "destination": "https://growile-pdf.vercel.app/pdf"
-    },
-    {
-      "source": "/pdf/sitemap.xml",
-      "destination": "https://growile-pdf.vercel.app/sitemap.xml"
     },
     {
       "source": "/pdf/assets/:path*",
@@ -77,10 +69,6 @@
     {
       "source": "/invoice",
       "destination": "https://growile-invoice.vercel.app/"
-    },
-    {
-      "source": "/invoice/sitemap.xml",
-      "destination": "https://growile-invoice.vercel.app/sitemap.xml"
     },
     {
       "source": "/invoice/:path*",

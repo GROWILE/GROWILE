@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://growile.com/sitemap.xml
-Sitemap: https://growile.com/sitemap_index.xml
