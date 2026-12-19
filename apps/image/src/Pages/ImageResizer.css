@@ -1,0 +1,35 @@
+.image-resizer-page { background: color-mix(in srgb, var(--color-accent) 3%, var(--color-secondary)); }
+.image-resizer-upload-section { width: 100%; max-width: 1240px; box-sizing: border-box; margin: 0 auto; padding: 40px 24px 20px; }
+.image-resizer-upload-box { width: 100%; }
+.image-resizer-options { width: min(100%, 820px); margin: 20px auto; padding: 20px; border: 1px solid color-mix(in srgb, var(--color-text-highlight) 30%, transparent); border-radius: 12px; background: var(--color-secondary); }
+.image-resizer-source-preview { display: block; width: min(100%, 360px); height: 180px; margin: 0 auto 18px; object-fit: contain; background: repeating-conic-gradient(#eee 0 25%, #fff 0 50%) 50% / 20px 20px; }
+.image-resizer-stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 18px; }
+.image-resizer-stat-grid span, .image-resizer-format-row label { display: grid; gap: 6px; color: var(--color-primary); font-size: 13px; }
+.image-resizer-stat-grid strong { font-size: 15px; }
+.image-resizer-percentage { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 16px 0; color: var(--color-primary); font-size: 14px; }
+.image-resizer-percentage span { width: 100%; text-align: center; font-weight: 700; }
+.image-resizer-percentage button, .image-resizer-reset, .image-resizer-download { padding: 8px 14px; border: 1px solid color-mix(in srgb, var(--color-primary) 24%, transparent); border-radius: 6px; background: var(--color-secondary); color: var(--color-primary); font: inherit; cursor: pointer; }
+.image-resizer-percentage button.active { border-color: var(--color-accent); background: var(--color-accent); color: #fff; }
+.image-resizer-dimensions { display: grid; grid-template-columns: 1fr 44px 1fr; align-items: end; gap: 12px; max-width: 560px; margin: 20px auto 8px; }
+.image-resizer-dimensions label { display: grid; gap: 6px; color: var(--color-primary); font-size: 13px; font-weight: 700; }
+.image-resizer-dimensions input, .image-resizer-format-row select { width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid color-mix(in srgb, var(--color-primary) 25%, transparent); border-radius: 6px; background: var(--color-secondary); color: var(--color-primary); font: inherit; }
+.image-resizer-lock { height: 40px; border: 1px solid color-mix(in srgb, var(--color-primary) 25%, transparent); border-radius: 6px; background: var(--color-secondary); cursor: pointer; }
+.image-resizer-lock.active { border-color: var(--color-accent); background: color-mix(in srgb, var(--color-accent) 12%, var(--color-secondary)); }
+.image-resizer-dimension-note { margin: 10px 0 18px; color: var(--color-primary); text-align: center; font-size: 14px; }
+.image-resizer-dimension-note em { color: var(--color-accent); font-style: normal; }
+.image-resizer-format-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 560px; margin: 0 auto 15px; }
+.image-resizer-format-row input[type="range"] { width: 100%; accent-color: var(--color-accent); }
+.image-resizer-actions { display: flex; justify-content: center; align-items: center; gap: 15px; min-height: 38px; }
+.image-resizer-loading { color: var(--color-accent); font-size: 14px; font-weight: 700; }
+.image-resizer-result { margin-top: 22px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--color-primary) 15%, transparent); color: var(--color-primary); text-align: center; }
+.image-resizer-result-only { display: flex; align-items: center; justify-content: center; width: min(100%, 1100px); min-height: 420px; box-sizing: border-box; margin: 60px auto; padding: 22px; border: 1px solid color-mix(in srgb, var(--color-text-highlight) 30%, transparent); border-radius: 12px; background: var(--color-secondary); }
+.image-resizer-result-only .image-resizer-result { margin-top: 0; padding-top: 0; border-top: 0; }
+.image-resizer-result-only .image-resizer-compare { width: 100%; }
+.image-resizer-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.image-resizer-compare span { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 700; }
+.image-resizer-compare img { width: 100%; height: 180px; object-fit: contain; background: repeating-conic-gradient(#eee 0 25%, #fff 0 50%) 50% / 20px 20px; }
+.image-resizer-result p { margin: 8px 0; font-size: 14px; }.image-resizer-result .is-reduced { color: #178447; font-weight: 700; }
+.image-resizer-download { margin-top: 10px; border: 0; background: var(--color-accent); color: #fff; font-weight: 700; }
+.image-resizer-error { max-width: 900px; margin: 0 auto 20px; padding: 0 24px; color: var(--color-accent); font-size: 15px; font-weight: 700; text-align: center; }
+@media (max-width: 600px) { .image-resizer-upload-section { padding: 24px 16px 12px; }.image-resizer-options { padding: 14px; }.image-resizer-stat-grid, .image-resizer-format-row { grid-template-columns: 1fr; }.image-resizer-dimensions { grid-template-columns: 1fr; }.image-resizer-lock { width: 100%; }.image-resizer-compare { grid-template-columns: 1fr; } }
+.image-resizer-download { background: var(--color-text-highlight); }

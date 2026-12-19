@@ -1,0 +1,198 @@
+.image-compressor-page {
+  background: color-mix(in srgb, var(--color-accent) 3%, var(--color-secondary));
+}
+
+.image-compressor-upload-section {
+  width: 100%;
+  max-width: 1240px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 40px 24px 20px;
+}
+
+.image-compressor-upload-layout {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.png-to-jpg-upload-layout {
+  display: block;
+}
+
+.jpg-to-png-upload-layout {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+}
+
+.jpg-to-webp-upload-layout {
+  display: block;
+}
+
+.png-to-webp-upload-layout {
+  display: block;
+}
+
+.webp-to-jpg-upload-layout {
+  display: block;
+}
+
+.webp-to-png-upload-layout {
+  display: block;
+}
+
+.image-converter-upload-layout {
+  display: block;
+}
+
+.image-converter-format-options {
+  display: grid;
+  gap: 14px;
+  width: min(100%, 520px);
+  margin: 0 auto 16px;
+}
+
+.image-converter-format-options > label:first-child {
+  display: grid;
+  gap: 8px;
+  color: var(--color-primary);
+  font-size: 14px;
+  text-align: center;
+}
+
+.image-converter-format-options select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 25%, transparent);
+  border-radius: 6px;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font: inherit;
+}
+
+.webp-to-jpg-background {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 16px;
+  color: var(--color-primary);
+  font-size: 14px;
+}
+
+.webp-to-jpg-background input[type="color"] {
+  width: 36px;
+  height: 28px;
+  padding: 2px;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 25%, transparent);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.jpg-to-webp-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.jpg-to-webp-comparison > div {
+  min-width: 0;
+  text-align: center;
+}
+
+.jpg-to-webp-comparison span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.jpg-to-webp-quality {
+  display: grid;
+  gap: 8px;
+  width: min(100%, 520px);
+  margin: 0 auto 16px;
+  color: var(--color-primary);
+  font-size: 14px;
+  text-align: center;
+}
+
+.jpg-to-webp-quality input {
+  width: 100%;
+  accent-color: var(--color-accent);
+}
+
+.image-compressor-upload-box {
+  width: 100%;
+}
+
+.image-compressor-options {
+  width: min(100%, 760px);
+  margin: 20px auto;
+  padding: 18px;
+  border: 1px solid color-mix(in srgb, var(--color-text-highlight) 30%, transparent);
+  border-radius: 10px;
+  background: var(--color-secondary);
+}
+
+.image-compressor-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 220px;
+  margin: 0 auto 16px;
+  object-fit: contain;
+}
+
+.image-compressor-file-size,
+.image-compressor-note {
+  margin: 8px 0;
+  color: var(--color-primary);
+  font-size: 14px;
+  text-align: center;
+}
+
+.image-compressor-note {
+  color: color-mix(in srgb, var(--color-primary) 65%, transparent);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.image-compressor-error {
+  margin: 16px 0 0;
+  color: var(--color-accent);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .image-compressor-upload-layout {
+    width: 100%;
+  }
+
+  .image-compressor-upload-layout .ad-space-vertical {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .image-compressor-upload-section {
+    padding: 24px 16px 12px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .image-compressor-upload-section {
+    width: 100%;
+    max-width: 1240px;
+  }
+
+  .jpg-to-webp-comparison {
+    grid-template-columns: 1fr;
+  }
+}

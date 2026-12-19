@@ -1,0 +1,62 @@
+@import "../../../packages/ui/src/Colors.css";
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "Manrope", sans-serif;
+  color: var(--color-primary);
+  background: var(--color-secondary);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  min-width: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+@media (min-width: 1000px) {
+  .navbar-container,
+  .hero,
+  .how-to-use,
+  .h2-section,
+  .tools-footer-inner,
+  .footer-cta,
+  .footer-columns,
+  .footer-legal,
+  .all-image-tools,
+  .image-compressor-upload-section,
+  .background-remover-upload-section {
+    width: 100%;
+    max-width: none;
+  }
+}

@@ -1,0 +1,154 @@
+.all-image-tools {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding: 56px 24px 80px;
+  color: var(--color-primary);
+}
+
+.all-image-tools-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.all-image-tools-eyebrow {
+  margin: 0 0 8px;
+  color: var(--color-text-highlight);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.all-image-tools h1 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 44px);
+}
+
+.all-image-tools-heading p:last-child {
+  margin: 10px 0 0;
+  color: color-mix(in srgb, var(--color-primary) 58%, transparent);
+}
+
+.all-image-tools-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 380px);
+  padding: 12px 14px;
+  border: 2px solid var(--color-text-highlight);
+  border-radius: 10px;
+  background: var(--color-secondary);
+}
+
+.all-image-tools-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  font: inherit;
+}
+
+.all-image-tools-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.all-image-tools-filters button {
+  padding: 9px 16px;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 14%, transparent);
+  border-radius: 999px;
+  background: var(--color-secondary);
+  color: color-mix(in srgb, var(--color-primary) 64%, transparent);
+  cursor: pointer;
+}
+
+.all-image-tools-filters button.active,
+.all-image-tools-filters button:hover {
+  border-color: var(--color-text-highlight);
+  background: var(--color-text-highlight);
+  color: var(--color-secondary);
+}
+
+.all-image-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+}
+
+.all-image-tools-grid .growile-toolcard {
+  min-height: 210px;
+}
+
+.image-tool-card-wrapper {
+  position: relative;
+  min-width: 0;
+}
+
+.image-tool-card-wrapper .growile-toolcard {
+  width: 100%;
+}
+
+.image-toolcard-unavailable {
+  opacity: 0.78;
+}
+
+.image-tool-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-primary) 7%, var(--color-secondary));
+  color: color-mix(in srgb, var(--color-primary) 70%, transparent);
+  font-size: 11px;
+  font-weight: 700;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.image-tool-badge-popular {
+  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-secondary));
+  color: var(--color-accent);
+}
+
+.all-image-tools-empty {
+  padding: 48px 0;
+  color: color-mix(in srgb, var(--color-primary) 58%, transparent);
+  text-align: center;
+}
+
+.image-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .all-image-tools-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .all-image-tools-search {
+    width: auto;
+  }
+
+  .all-image-tools-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .all-image-tools {
+    padding: 36px 16px 56px;
+  }
+
+  .all-image-tools-grid { grid-template-columns: 1fr; }
+}
