@@ -9,4 +9,7 @@
   <sitemap>
     <loc>https://growile.com/pdf/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://growile.com/image/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>

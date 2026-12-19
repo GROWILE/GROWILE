@@ -42,6 +42,10 @@
       "destination": "https://image-xi-jet.vercel.app/image-assets/:path*"
     },
     {
+      "source": "/image/sitemap.xml",
+      "destination": "https://image-xi-jet.vercel.app/sitemap.xml"
+    },
+    {
       "source": "/image/:path*",
       "destination": "https://image-xi-jet.vercel.app/image/:path*"
     },
