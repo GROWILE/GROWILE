@@ -76,7 +76,7 @@
 
 .all-image-tools-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
   gap: 16px;
 }
 
@@ -95,26 +95,6 @@
 
 .image-toolcard-unavailable {
   opacity: 0.78;
-}
-
-.image-tool-badge {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  z-index: 1;
-  padding: 5px 8px;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--color-primary) 7%, var(--color-secondary));
-  color: color-mix(in srgb, var(--color-primary) 70%, transparent);
-  font-size: 11px;
-  font-weight: 700;
-  pointer-events: none;
-  white-space: nowrap;
-}
-
-.image-tool-badge-popular {
-  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-secondary));
-  color: var(--color-accent);
 }
 
 .all-image-tools-empty {
@@ -142,7 +122,7 @@
     width: auto;
   }
 
-  .all-image-tools-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+  .all-image-tools-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
 }
 
 @media (max-width: 600px) {

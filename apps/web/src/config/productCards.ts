@@ -19,6 +19,14 @@ export const webProductCards: Product[] = [
     description: "Professional invoicing that keeps your billing clear and moving.",
     tags: ["NON-GST", "GST"],
   },
+  {
+    id: "image",
+    title: "Image Tools",
+    href: "/image",
+    buttonLabel: "Explore Image Tools",
+    description: "Compress, resize, convert, and edit images online.",
+    tags: [],
+  },
 ];
 
 export const webProductList: ProductItem[] = webProductCards.map(/* Builds a value for each item in the collection. */ (product) => ({

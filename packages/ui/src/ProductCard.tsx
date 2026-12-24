@@ -25,7 +25,10 @@ export default function ProductCard({
   return (
     <a href={product.href} className={`product-card ${productClass}`.trim()}>
       <div className="product-icon-wrap">
-        <DocumentIcon label={product.title === "PDF Tools" ? "PDF" : undefined} />
+        <DocumentIcon
+          label={product.title === "PDF Tools" ? "PDF" : undefined}
+          image={product.id === "image"}
+        />
       </div>
       <div className="product-card-content">
         <h3 className="product-title">{product.title}</h3>

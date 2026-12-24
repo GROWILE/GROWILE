@@ -3,6 +3,7 @@ import Navbar from "../../../../packages/ui/src/Navbar";
 import { getProductNavigationLinks } from "../../../../packages/ui/src/productNavigation";
 import { imageToolCategories, imageTools, type ImageToolCategory } from "../config/imageTools";
 import { ImageToolIcon } from "./AllImageTools";
+import ImageBreadcrumb from "./ImageBreadcrumb";
 
 const categoryIcons: Record<ImageToolCategory, Parameters<typeof ImageToolIcon>[0]["kind"]> = {
   Conversion: "convert",
@@ -47,18 +48,21 @@ const imageNavToolGroups = imageToolCategories
 
 export default function ImageNavBar() {
   return (
-    <Navbar
-      logoAlt="Growile Image tools"
-      logoSrc={logo}
-      products={{
-        label: "Products",
-        items: getProductNavigationLinks("/invoice"),
-      }}
-      tools={{
-        label: "All Tools",
-        items: [],
-        groups: imageNavToolGroups,
-      }}
-    />
+    <>
+      <Navbar
+        logoAlt="Growile Image tools"
+        logoSrc={logo}
+        products={{
+          label: "Products",
+          items: getProductNavigationLinks("/invoice"),
+        }}
+        tools={{
+          label: "All Tools",
+          items: [],
+          groups: imageNavToolGroups,
+        }}
+      />
+      <ImageBreadcrumb />
+    </>
   );
 }

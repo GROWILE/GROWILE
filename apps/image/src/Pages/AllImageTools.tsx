@@ -86,7 +86,6 @@ export default function AllImageTools() {
         <div className="all-image-tools-grid">
           {filteredTools.map((tool, index) => {
             const colorTheme = imageToolCardThemes[index % imageToolCardThemes.length];
-            const badge = tool.available ? "🔥 Popular" : tool.popular ? "🔥 Popular · Coming soon" : "Coming soon";
             return (
               <div className="image-tool-card-wrapper" key={tool.id}>
                 {tool.available ? (
@@ -108,9 +107,6 @@ export default function AllImageTools() {
                     </div>
                   </article>
                 )}
-                <span className={`image-tool-badge${tool.popular ? " image-tool-badge-popular" : ""}`}>
-                  {badge}
-                </span>
               </div>
             );
           })}

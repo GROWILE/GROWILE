@@ -39,6 +39,10 @@
   --product-icon-color: var(--color-tool-orange);
 }
 
+.product-card-image {
+  --product-icon-color: var(--color-tool-green);
+}
+
 /* Styles the product document label for flex layout and alignment. */
 .product-document-label {
   align-items: center;
